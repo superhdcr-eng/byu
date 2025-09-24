@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f9f9f9;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 2em;
+    color: #359381;
+    pointer-events: none;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #359381;
+    padding: 6px 15px;
+    border-radius: 20px;
+    margin: 0 10px;
+    font-weight: 600;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    background: #359381;
+    color: #FFF;
+}
+
+.parallax {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120vh;
+}
+
+.parallax img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+}
+
+.sec {
+    position: relative;
+    background: #003329;
+    padding: 100px;
+}
+
+.sec h2 {
+    font-size: 3em;
+    color: #FFF;
+    margin-bottom: 10px;
+    
+}
+
+.sec p {
+    font-size: 1em;
+    color: #FFF;
+    font-weight: 300;
+}
+
+.sec2 {
+    position: relative;
+    background:#3B3291;
+    padding: 100px;
+}
+
+.sec2 h2 {
+    font-size: 3em;
+    color: #FFF;
+    margin-bottom: 10px;
+    
+}
+
+.sec2 p {
+    font-size: 1em;
+    color: #FFF;
+    font-weight: 300;
+}
+
+#text {
+    position: absolute;
+    font-size: 5em;
+    color: #FFF;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, .2);
+    animation: text linear;
+    animation-timeline: view();
+    transform: translateY(-300px);
+}
+
+@keyframes text {
+    50%{
+        color: #FFF;
+    }
+    100%{
+        color: #359381;
+        transform: translateY(400px);
+    }
+}
+
+#hill1 {
+    animation: hill1 linear;
+    animation-timeline: view();
+    transform: translateY(-200px);
+}
+
+@keyframes hill1 {
+    100%{
+        color: #359381;
+        transform: translateY(350px);
+    }
+}
+
+#hill2 {
+    animation: hill2 linear;
+    animation-timeline: view();
+    transform: translateX(200px);
+}
+
+@keyframes hill2 {
+    100%{
+        color: #359381;
+        transform: translateX(-200px);
+    }
+}
+
+#hill3 {
+    animation: hill3 linear;
+    animation-timeline: view();
+    transform: translateX(-100px);
+}
+
+@keyframes hill3 {
+    100%{
+        color: #359381;
+        transform: translateX(200px);
+    }
+}
+
+#leaf {
+    animation: leaf linear;
+    animation-timeline: view();
+    transform: translate(-250px, 340px);
+}
+
+@keyframes leaf {
+    100%{
+        color: #359381;
+        transform: translate(300px, -400px);
+    }
+}
+
+#tree {
+    animation: tree linear;
+    animation-timeline: view();
+    transform: translateY(-500px);
+}
+
+@keyframes tree {
+    100%{
+        color: #359381;
+        transform: translateY(500px);
+    }
+}
+
+#hill4, hill5 {
+    animation: plant linear;
+    animation-timeline: view();
+    transform: translateY(-400px);
+}
+
+@keyframes plant {
+    100%{
+        color: #359381;
+        transform: translateY(300px);
+    }
+}
+
+.parallax2 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120vh;
+    background: linear-gradient(to top, #4ba795 30%, #003329);
+}
+
+.parallax2 img {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    pointer-events: none;
+}
+
+#text2 {
+    position: absolute;
+    font-size: 5em;
+    color: #FFF;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, .2);
+    animation: text linear;
+    animation-timeline: view();
+    transform: translateY(-300px);
+}
+
+@keyframes text2 {
+    50%{
+        color: #FFF;
+    }
+    100%{
+        color: #359381;
+        transform: translateY(400px);
+    }
+}
+
+#leaf1 {
+    animation: leaf1 linear;
+    animation-timeline: view();
+    transform: translateX(200px);
+}
+
+@keyframes leaf1 {
+    100%{
+        color: #359381;
+        transform: translateX(-200px);
+    }
+}
+
+#leaf2 {
+    animation: leaf2 linear;
+    animation-timeline: view();
+    transform: translateX(-100px);
+}
+
+@keyframes leaf2 {
+    100%{
+        color: #359381;
+        transform: translateX(200px);
+    }
+}
